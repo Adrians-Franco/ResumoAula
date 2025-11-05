@@ -19,5 +19,5 @@ bancodados.db
         })
     })
     .catch((e) => {
-        console.log('não foi possivel conectar com o banco'+ e)
+        console.log('não foi possivel conectar com o banco' + e)
     })
